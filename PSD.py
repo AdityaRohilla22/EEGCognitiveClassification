@@ -11,7 +11,7 @@ def get_all_files(directory):
             all_files.append(os.path.join(root, file))
     return all_files
 
-# data_path = 'your_mat_EEG_data_path'
+# data_path = 'EEG_data_path'
 data_path = './derivatives_data/feature/mat'
 data_paths = os.listdir(data_path)
 data = []
